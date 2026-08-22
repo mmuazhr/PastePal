@@ -1,0 +1,18 @@
+# Generated Xcode project (regenerate with `xcodegen`)
+*.xcodeproj/
+*.xcworkspace/
+
+# Build artifacts
+build/
+DerivedData/
+
+# macOS junk
+.DS_Store
+
+# Swift Package Manager (in case we add packages later)
+.swiftpm/
+.build/
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
