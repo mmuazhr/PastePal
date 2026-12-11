@@ -92,4 +92,4 @@ PastePal/
 
 ## License
 
-MIT — do whatever you want with it.
+MIT. See [LICENSE](LICENSE).
